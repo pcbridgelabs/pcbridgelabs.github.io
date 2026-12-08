@@ -1,12 +1,84 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Privacy policy | PC Bridge Labs</title><meta name="description" content="PC Bridge Labs Android app documentation and support."><link rel="icon" type="image/svg+xml" href="keyboard.svg"><link rel="stylesheet" href="style.css"></head>
-<body><header><a class="brand" href="index.html">PC Bridge Labs</a><nav aria-label="Main navigation"><a href="index.html">Apps &amp; support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav></header><main><article><p class="eyebrow">PC Keyboard – Shortcut Fix</p><h1>Privacy policy</h1><p class="muted">Last updated: December 7, 2026</p><p>This policy describes how PC Bridge Labs, the independent developer of PC Keyboard – Shortcut Fix (the “app”), handles information. Contact: <a href="mailto:pcbridgelabs@gmail.com">pcbridgelabs@gmail.com</a>.</p>
-<h2>1. Keyboard input and Accessibility Service</h2><p>The app uses Android's Accessibility Service and its own input method (IME) to make physical keyboard shortcuts available to compatible foreground apps when you enable PC mode. Android grants the service access to keyboard events and the active window. The app uses the active window's package identifier and input-session metadata to check where events can be forwarded, and processes key presses and releases in memory. It does not read text from window contents for this purpose.</p><p>Supported events are passed through Android's input connection to the focused app. The app temporarily retains held key events in memory to release them correctly. It is designed not to forward input in recognized password fields or on the lock screen. It does not maintain a typed-text history or transmit keyboard events to PC Bridge Labs, advertising providers or analytics services. The receiving app may independently process or transmit the events, including to your remote computer, under its own privacy policy.</p><p>Keyboard handling runs in a separate process with direct Internet access denied by Android's process configuration. Advertising and billing run in the interface process. These processes exchange settings and usage/entitlement information, not keyboard events. This is a safeguard, not a guarantee of complete isolation.</p><p>You can turn off PC mode at any time, revoke the Accessibility Service in Android settings and disable the app's input method. Some features will not work without these permissions.</p>
-<h2>2. Information stored on your device</h2><p>The app stores settings such as your preferred input method, mode, language, theme, remaining usage time, and local purchase entitlement state in its private Android storage. It also uses keyboard device information and app identifiers locally to determine compatibility and route input. These records support app functionality and remain until changed, cleared or removed with the app. Clearing app data or uninstalling removes local state; purchases may be recoverable through Google Play.</p>
-<h2>3. Advertising and privacy choices</h2><p>The app integrates Google AdMob (Google Mobile Ads SDK) for banner and optional rewarded advertising. Google may collect and process IP addresses (which can indicate approximate location), app/ad interactions, device or app identifiers, and performance or diagnostic information for advertising, measurement, analytics and fraud prevention. The current app manifest removes the Android advertising ID permission; other identifiers may still be processed. Keyboard input is not supplied to the advertising SDK.</p><p>The app integrates Google's User Messaging Platform (UMP) to request and manage advertising privacy choices where applicable. Ad requests are subject to the SDK's consent and eligibility checks. Where available or required, you can revisit these choices using Advertising privacy choices in app settings. Refusing consent may affect which ads are available. This is distinct from the permission to use the keyboard service.</p><p>Learn more: <a href="https://policies.google.com/privacy">Google Privacy Policy</a>, <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites and apps that use its services</a>, and <a href="https://myadcenter.google.com/">Google ad controls</a>.</p>
-<h2>4. Purchases</h2><p>Google Play Billing handles in-app purchases, payment details and transaction processing. The app receives purchase information (such as product identifiers, purchase status and purchase tokens) to determine and restore access. PC Bridge Labs does not directly receive or store your payment card details. Google's handling of purchase information is subject to its privacy policy and <a href="https://play.google.com/intl/en_us/about/play-terms/">Google Play terms</a>.</p>
-<h2>5. Support and website</h2><p>When you open the More apps section, the app requests a public catalog and, if available, small app icons from our GitHub Pages website over HTTPS. The hosting provider may receive standard connection information, such as your IP address and request metadata, to serve these files and maintain security. The catalog requests do not include keyboard input, purchase tokens, advertising identifiers or an app account identifier supplied by us. The app may cache the catalog and icons locally for offline use. You can choose whether to open the Google Play listing of another app.</p><p>If you contact us, we receive your email address, message and any information you choose to provide. We use this information to answer requests, troubleshoot issues and meet applicable obligations. Support correspondence is retained only as reasonably needed for these purposes or as required by law. This website uses no first-party analytics scripts, advertising or contact forms. It is hosted by GitHub Pages, which may process connection information such as IP addresses for hosting and security. See <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>.</p>
-<h2>6. Sharing, retention and international processing</h2><p>We do not sell keyboard data. Google receives information as described above for advertising, consent and billing; GitHub hosts the website. Information may be disclosed when required by law. These providers may process information outside your country and retain it under their own policies. We do not operate an app account database or store users' keyboard input on a server.</p>
-<h2>7. Your choices and rights</h2><p>Depending on your location, you may have rights to access, correct, delete or restrict personal information, object to processing, withdraw consent, or complain to a supervisory authority. Where consent is required, it is used for the relevant optional processing; app functionality, support, transactions, fraud prevention and legal compliance may rely on other applicable legal bases. For requests concerning information we hold, contact us at the address above. For information controlled by Google or GitHub, use their privacy channels as appropriate. Withdrawal of consent does not affect earlier lawful processing.</p>
-<h2>8. Security and children</h2><p>We use Android permission controls, private local storage, process-level network restrictions and encrypted network connections where supported. No security measure is absolute. The app is a general-purpose utility and is not directed to children. If you believe a child has provided personal information to us, please contact us.</p>
-<h2>9. Changes</h2><p>We may revise this policy as the app or applicable requirements change. The current version will be available at this page with its update date.</p></article></main><footer>© 2026 PC Bridge Labs · <a href="mailto:pcbridgelabs@gmail.com">Contact support</a></footer></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Privacy Policy for PC Keyboard – Shortcut Fix by PC Bridge Labs.">
+  <title>Privacy Policy — PC Keyboard – Shortcut Fix</title>
+  <style>
+    :root { font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; line-height: 1.65; color-scheme: light dark; }
+    body { margin: 0; background: #101017; color: #e9e9f1; }
+    main { max-width: 820px; margin: 0 auto; padding: 44px 24px 64px; }
+    h1 { font-size: clamp(1.8rem,4vw,2.45rem); line-height: 1.18; margin: .2em 0 .4em; }
+    h2 { font-size: 1.27rem; margin: 2.1em 0 .65em; color: #fff; }
+    h3 { font-size: 1.03rem; margin: 1.4em 0 .5em; color: #fff; }
+    p, li { max-width: 78ch; }
+    ul { padding-left: 1.35rem; }
+    li { margin: .35rem 0; }
+    a { color: #ff82c9; overflow-wrap: anywhere; }
+    a:focus-visible { outline: 2px solid #ff82c9; outline-offset: 3px; }
+    .eyebrow { text-transform: uppercase; letter-spacing: .13em; font-size: .79rem; font-weight: 700; color: #ee87c0; }
+    .meta { color: #b1b2c2; margin-top: 0; }
+    .summary { padding: 16px 18px; border: 1px solid #494154; border-radius: 12px; background: #1c1b27; }
+    .summary p { margin: 0; }
+    footer { margin-top: 3rem; border-top: 1px solid #3a3949; padding-top: 1.3rem; color: #b1b2c2; }
+    @media (prefers-color-scheme: light) {body {background: #fbf9fd; color:#24222a;} h2,h3 {color:#1b1820;} .summary {background:#f7eef7; border-color:#e5d5e5;} .meta,footer{color:#555361;} a{color:#a52270;} footer{border-color:#ddd6e0;} .eyebrow{color:#a52270;} }
+  </style>
+</head>
+<body>
+<main>
+  <div class="eyebrow">PC Bridge Labs</div>
+  <h1>PC Keyboard – Shortcut Fix</h1>
+  <p class="meta"><strong>Privacy Policy</strong> · Last updated: December 8, 2026</p>
+  <div class="summary"><p>PC Keyboard handles physical keyboard events locally to help compatible Android apps receive PC shortcuts. It does not keep a keystroke history or send keystrokes to PC Bridge Labs. The app also uses Google services for advertising, consent and in-app purchases; those services may collect and process data as explained below.</p></div>
+
+  <h2 id="keyboard">1. Keyboard input and Accessibility Service</h2>
+  <p>The app uses Android's Accessibility Service and its own input method (IME) to make physical keyboard shortcuts available to compatible foreground apps. While the service is enabled, it receives physical key events even when PC mode is off; the app forwards them only in PC mode. In PC mode it uses the package identifier of the active window and input-session metadata to check where events can be forwarded, and processes key presses and releases in memory. It does not read text or other content from windows.</p>
+  <p>The service processes supported key presses and releases to deliver keyboard shortcuts, including Win and Alt+Tab, to the active compatible app. The keyboard processing component is isolated from the app's advertising and billing components and does not have network access. It does not store a history of keys or transmit key events to PC Bridge Labs. An app receiving those events, such as a remote desktop or streaming app, may transmit them to a remote computer according to that app's own policies.</p>
+  <p>The app excludes standard password fields and the Android lock screen from forwarding, but it may not recognize every sensitive input field. Turn off PC mode when entering sensitive information.</p>
+
+  <h3>Automatic PC mode for selected apps</h3>
+  <p>When you open the Other apps screen, the app obtains from Android a list of the apps on your device that can be launched (their names, icons and package identifiers) so that you can choose some of them. This list is held in memory only and is not stored.</p>
+  <p>The package identifiers of the apps you select are saved in the app's private storage. While at least one app is selected, the Accessibility Service checks the package identifier of the app in front, even when PC mode is off, to turn PC mode on when a selected app opens and off when you leave it. It also checks on your device whether the app in front is a launchable app or the home screen, to tell it apart from system windows. The app does not keep a history of the apps you use.</p>
+  <p>This information is processed on your device. Our code does not send the app list, your selection or the app in front to PC Bridge Labs or any other recipient, and does not pass them to the advertising or billing SDKs. To stop these checks, clear your selection or turn off the Accessibility Service.</p>
+  <p>You can turn off PC mode at any time in the app or through its Quick Settings tile. You can revoke the Accessibility Service and input method permissions through Android settings.</p>
+
+  <h2 id="local-data">2. Information stored on your device</h2>
+  <p>PC Keyboard stores local preferences and operating state, such as PC mode settings, theme and language preferences, free-time balance, and the locally cached purchase-entitlement state. It also uses keyboard device information and app identifiers locally to determine compatibility and route input. If you use automatic PC mode, it also stores the package identifiers of the apps you selected.</p>
+  <p>These app-controlled settings are stored in the app's private local storage, not in a PC Bridge Labs cloud account. You can remove them by clearing the app's storage or uninstalling it, subject to Android's behavior. Clearing local state does not cancel or remove a Google Play purchase attached to your Google account.</p>
+
+  <h2 id="advertising">3. Advertising and privacy choices</h2>
+  <p>The free version may show banner ads and offer optional rewarded ads that add PC mode time. PC Keyboard uses Google AdMob (Google Mobile Ads SDK) and Google's User Messaging Platform (UMP) to manage advertising and, where applicable, privacy choices.</p>
+  <p>Google's advertising services may automatically collect or process information such as your IP address (from which approximate location may be inferred), advertising or other device identifiers, interactions with ads and the app, crash reports, diagnostic information and technical information about your device or app. Depending on configuration and Google's services, other identifiers associated with Google services may also be processed. Google uses such data for advertising, measurement, analytics, security and fraud prevention. These data transfers are separate from the local keyboard-forwarding component.</p>
+  <p>For more information, see <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> and <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Google Mobile Ads SDK data disclosure</a>. Available advertising choices depend on your region, device and applicable consent requirements. Where offered, you can review your privacy choices through the app's Privacy settings.</p>
+  <p>Rewarded advertisements are initiated by the user. Completing an eligible rewarded ad grants the advertised amount of in-app time; simply closing an ad early does not grant the reward. The availability of advertising and rewards depends on network access, consent requirements and ad inventory.</p>
+
+  <h2 id="purchases">4. Purchases</h2>
+  <p>The app offers an optional one-time purchase through Google Play Billing for unrestricted PC mode use without ads. Google Play handles the purchase and payment processing. PC Keyboard receives purchase-status and entitlement information needed to enable and restore paid access; it does not receive payment-card details. Google may process purchase and account information under its own privacy policies. See <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> and <a href="https://play.google.com/about/play-terms/">Google Play Terms</a>.</p>
+
+  <h2 id="sharing">5. Data sharing and security</h2>
+  <p>PC Bridge Labs does not operate a server that receives keystrokes, a history of foreground apps or your selected-app list. The app's Google advertising and billing integrations may transmit data to Google as described in Sections 3 and 4. Third-party remote access applications used with PC Keyboard have their own privacy practices and are not controlled by PC Bridge Labs.</p>
+  <p>Google's SDKs use encrypted connections for their standard data transmissions. PC Keyboard limits access to its locally stored settings using Android application storage mechanisms. No security measure can guarantee absolute protection.</p>
+
+  <h2 id="choices">6. Your choices and data deletion</h2>
+  <ul>
+    <li>Disable PC mode or revoke Accessibility / IME access through Android settings.</li>
+    <li>Clear your selected apps to stop automatic foreground-app checks, or disable the Accessibility Service.</li>
+    <li>Use the available Privacy settings to manage advertising choices where supported.</li>
+    <li>Clear app storage or uninstall PC Keyboard to delete local application settings and time credits.</li>
+    <li>For data processed by Google services, consult Google's privacy controls and policies. You can also contact us with questions using the address below.</li>
+  </ul>
+
+  <h2 id="children">7. Children</h2>
+  <p>PC Keyboard is intended as a productivity utility for adults and is not directed to children.</p>
+
+  <h2 id="updates">8. Changes to this policy</h2>
+  <p>We may update this Privacy Policy when the app's behavior, connected services or applicable requirements change. We will publish the updated text here with a revised date.</p>
+
+  <h2 id="contact">9. Contact</h2>
+  <p>PC Keyboard – Shortcut Fix is provided by the independent developer PC Bridge Labs. For questions about privacy or this policy, email <a href="mailto:pcbridgelabs@gmail.com">pcbridgelabs@gmail.com</a>.</p>
+  <footer>© 2026 PC Bridge Labs · <a href="terms.html">Terms of Use</a> · <a href="mailto:pcbridgelabs@gmail.com">Contact support</a></footer>
+</main>
+</body>
+</html>
