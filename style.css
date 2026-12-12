@@ -1,1 +1,129 @@
-*{box-sizing:border-box}html{color-scheme:dark}body{margin:0;background:#17191b;color:#e9edeb;font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:#87dcb4;text-underline-offset:3px}a:focus-visible{outline:3px solid #87dcb4;outline-offset:4px}header,main,footer{max-width:840px;margin:auto;padding:28px 24px}header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;border-bottom:1px solid #373d40}header a.brand{font-weight:750;color:#f5f7f6;text-decoration:none;font-size:20px}nav{display:flex;flex-wrap:wrap;gap:18px;font-size:14px}main{padding-top:44px;padding-bottom:60px}h1{font-size:clamp(32px,5vw,48px);line-height:1.15;letter-spacing:-.03em;margin:0 0 16px}h2{font-size:23px;line-height:1.3;margin:32px 0 10px}p{margin:0 0 16px}li{margin:8px 0}.muted{color:#b6bfbc}.eyebrow{text-transform:uppercase;letter-spacing:.12em;color:#87dcb4;font-size:12px;font-weight:700}.panel{border:1px solid #3d4845;border-radius:20px;background:#22272a;padding:24px;margin:24px 0}.app{display:flex;gap:20px;align-items:flex-start}.app img{width:88px;height:88px;flex-shrink:0;border-radius:18px}.app h2{margin:0 0 10px}.pill{display:inline-block;border:1px solid #536760;border-radius:100px;padding:3px 12px;font-size:13px;color:#b6e3cd;margin-bottom:12px}footer{color:#b6bfbc;font-size:13px;border-top:1px solid #373d40}article{max-width:760px}article h2{padding-top:6px} @media(max-width:480px){.app{flex-direction:column}header,main,footer{padding-left:20px;padding-right:20px}}
+/* Carbon Neon / Pure Carbon — Neo Mint web adaptation.
+   Visual foundation: pcbridge-design-system, tokens/carbon-neon.json.
+   Fonts are self-hosted under OFL 1.1; see assets/fonts. */
+@font-face {
+  font-family: "Noto Sans";
+  src: url("assets/fonts/noto-sans-regular.ttf") format("truetype");
+  font-style: normal; font-weight: 400; font-display: swap;
+}
+@font-face {
+  font-family: "Noto Sans";
+  src: url("assets/fonts/noto-sans-bold.ttf") format("truetype");
+  font-style: normal; font-weight: 700; font-display: swap;
+}
+@font-face {
+  font-family: "PT Sans";
+  src: url("assets/fonts/pt-sans-regular.ttf") format("truetype");
+  font-style: normal; font-weight: 400; font-display: swap;
+}
+:root {
+  color-scheme: dark;
+  --background: #0B0C0D;
+  --surface: #161819;
+  --elevated: #202223;
+  --border: #343638;
+  --text: #F5F5F5;
+  --secondary: #A5A7AA;
+  --neon: #39F3C6;
+  --accent: #39F3C6;
+  --card-radius: 16px;
+  --button-radius: 10px;
+  --space: 16px;
+  --main-font: "Noto Sans", system-ui, sans-serif;
+  --aux-font: "PT Sans", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: light) {
+  :root {
+    color-scheme: light;
+    --background: #F5F5F5;
+    --surface: #FFFFFF;
+    --elevated: #EAEAEA;
+    --border: #D6D6D6;
+    --text: #111417;
+    --secondary: #56606B;
+    --accent: #007D65;
+  }
+}
+*, *::before, *::after { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--background); color: var(--text);
+  font: 400 16px/1.7 var(--main-font);
+  -webkit-text-size-adjust: 100%;
+}
+a { color: var(--accent); text-underline-offset: 3px; overflow-wrap: anywhere; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 4px; }
+img { display: block; max-width: 100%; }
+.site-header, main, .site-footer { width: min(100%, 1000px); margin-inline: auto; padding-inline: 32px; }
+.site-header {
+  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+  gap: var(--space); padding-block: 20px; border-bottom: 1px solid var(--border);
+}
+.brand {
+  display: inline-flex; align-items: center; gap: 12px;
+  color: var(--text); font-size: 20px; font-weight: 700; text-decoration: none;
+}
+.brand img {
+  width: 48px; height: 48px; object-fit: contain; flex: none;
+  background: #000; border-radius: var(--button-radius);
+}
+nav { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 18px; font: 400 15px/1.5 var(--aux-font); }
+nav a { color: var(--secondary); text-decoration: none; padding-block: 10px; min-height: 44px; }
+nav a:hover, nav a[aria-current="page"] { color: var(--accent); }
+nav a[aria-current="page"] { text-decoration: underline; text-underline-offset: 7px; }
+main { padding-block: 48px 64px; }
+.hero { padding-block: 16px 40px; }
+h1, h2, h3 { margin: 0; line-height: 1.25; font-weight: 700; overflow-wrap: anywhere; }
+h1 { max-width: 740px; font-size: clamp(2rem, 5vw, 3.25rem); letter-spacing: -.035em; margin-bottom: 16px; }
+h2 { font-size: 1.4rem; margin: 32px 0 12px; }
+h3 { font-size: 1.2rem; margin: 0 0 12px; }
+p { margin: 0 0 16px; }
+li { margin-block: 8px; }
+.muted, .meta { color: var(--secondary); }
+.eyebrow { font: 400 13px/1.5 var(--aux-font); letter-spacing: .12em; text-transform: uppercase; color: var(--accent); margin: 0 0 12px; }
+.hero-copy { max-width: 65ch; font-size: 1.08rem; margin-bottom: 0; }
+.section-title { margin: 0 0 16px; }
+.panel, .summary {
+  border: 1px solid var(--border); border-radius: var(--card-radius);
+  background: var(--surface); padding: 24px;
+}
+.panel > :last-child, .summary > :last-child { margin-bottom: 0; }
+.app { display: flex; align-items: flex-start; gap: 24px; }
+.app-icon {
+  width: 96px; height: 96px; flex: none; object-fit: contain;
+  background: #000; border-radius: var(--card-radius); border: 1px solid var(--border);
+}
+.app-copy { min-width: 0; }
+.pill {
+  display: inline-block; font: 400 14px/1.5 var(--aux-font);
+  color: var(--accent); border: 1px solid var(--border); border-radius: 999px;
+  padding: 3px 12px; margin-bottom: 12px;
+}
+.actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.button {
+  display: inline-flex; min-height: 44px; align-items: center; justify-content: center;
+  padding: 9px 16px; border: 1px solid var(--accent); border-radius: var(--button-radius);
+  color: var(--accent); background: transparent; text-decoration: none;
+  font: 400 15px/1.5 var(--aux-font);
+}
+.button:hover { background: var(--elevated); }
+.support { margin-top: 40px; }
+.site-footer { padding-block: 24px; border-top: 1px solid var(--border); color: var(--secondary); font: 400 14px/1.6 var(--aux-font); }
+.legal-page main { max-width: 840px; }
+.legal-page article { max-width: 78ch; }
+.legal-page h1 { font-size: clamp(1.8rem, 4vw, 2.45rem); }
+.legal-page h2 { margin-top: 2em; font-size: 1.3rem; }
+.legal-page h3 { margin: 1.4em 0 .5em; font-size: 1.08rem; }
+.legal-page ul { padding-left: 1.35rem; }
+.legal-page main footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--secondary); }
+@media (max-width: 560px) {
+  .site-header, main, .site-footer { padding-inline: 20px; }
+  .site-header { gap: 8px; }
+  nav { gap: 6px 16px; }
+  main { padding-block: 32px 48px; }
+  .hero { padding-block: 8px 32px; }
+  .app { flex-direction: column; gap: 16px; }
+  .panel, .summary { padding: 20px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation: none !important; transition: none !important; }
+}
