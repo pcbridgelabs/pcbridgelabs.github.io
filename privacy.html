@@ -21,7 +21,7 @@
 <main>
   <div class="eyebrow">PC Bridge Labs</div>
   <h1>PC Keyboard – Shortcut Fix</h1>
-  <p class="meta"><strong>Privacy Policy</strong> · Last updated: December 8, 2026</p>
+  <p class="meta"><strong>Privacy Policy</strong> · Last updated: December 28, 2026</p>
   <div class="summary"><p>PC Keyboard handles physical keyboard events locally to help compatible Android apps receive PC shortcuts. It does not keep a keystroke history or send keystrokes to PC Bridge Labs. The app also uses Google services for advertising, consent and in-app purchases; those services may collect and process data as explained below.</p></div>
 
   <h2 id="keyboard">1. Keyboard input and Accessibility Service</h2>
@@ -36,7 +36,7 @@
   <p>You can turn off PC mode at any time in the app or through its Quick Settings tile. You can revoke the Accessibility Service and input method permissions through Android settings.</p>
 
   <h2 id="local-data">2. Information stored on your device</h2>
-  <p>PC Keyboard stores local preferences and operating state, such as PC mode settings, theme and language preferences, free-time balance, and the locally cached purchase-entitlement state. It also uses keyboard device information and app identifiers locally to determine compatibility and route input. If you use automatic PC mode, it also stores the package identifiers of the apps you selected.</p>
+  <p>PC Keyboard stores local preferences and operating state, such as PC mode settings, theme and language preferences, free-time balance, and the locally cached purchase-entitlement state. It also uses keyboard device information and app identifiers locally to determine compatibility and route input. If you use automatic PC mode, it also stores the package identifiers of the apps you selected. When you open More apps, PC Keyboard caches the PC Bridge Labs catalog and app icons on your device.</p>
   <p>These app-controlled settings are stored in the app's private local storage, not in a PC Bridge Labs cloud account. You can remove them by clearing the app's storage or uninstalling it, subject to Android's behavior. Clearing local state does not cancel or remove a Google Play purchase attached to your Google account.</p>
 
   <h2 id="advertising">3. Advertising and privacy choices</h2>
@@ -50,6 +50,11 @@
 
   <h2 id="sharing">5. Data sharing and security</h2>
   <p>PC Bridge Labs does not operate a server that receives keystrokes, a history of foreground apps or your selected-app list. The app's Google advertising and billing integrations may transmit data to Google as described in Sections 3 and 4. Third-party remote access applications used with PC Keyboard have their own privacy practices and are not controlled by PC Bridge Labs.</p>
+  <h3 id="catalog">More apps from PC Bridge Labs</h3>
+  <p>When you open or return to the More apps screen, PC Keyboard may download a list of PC Bridge Labs apps and their icons from <a href="https://pcbridgelabs.github.io/">our website</a> over HTTPS. This catalog is separate from the list of installed apps used for automatic PC mode. Our code adds no account, purchase, advertising or device identifiers to catalog requests. It does not send your keystrokes, typed text, settings or list of installed apps with these requests.</p>
+  <p>The app does not schedule background catalog updates. It can display the last saved catalog and icons offline while they remain in the cache. You can remove these files by clearing the app’s cache in Android settings.</p>
+  <p>GitHub Pages hosts our website. GitHub logs and stores your IP address for security when you visit the site or download catalog files. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a>. If you choose a language on our website, the site saves your choice in your browser’s local storage when available. You can remove this preference by clearing site data in your browser.</p>
+  <h3>Security</h3>
   <p>Google's SDKs use encrypted connections for their standard data transmissions. PC Keyboard limits access to its locally stored settings using Android application storage mechanisms. No security measure can guarantee absolute protection.</p>
 
   <h2 id="choices">6. Your choices and data deletion</h2>
