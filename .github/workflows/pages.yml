@@ -1,0 +1,48 @@
+# Turns catalog-v2.json into the 20 language pages, apps.json and sitemap.xml.
+# Any branch and any pull request: build and test only, nothing is written.
+# The default branch: the generated files are committed and GitHub Pages is asked to publish them.
+name: Pages from the catalog
+on:
+  push:
+    paths: [catalog-v2.json, '**.webp', '**.jpeg', style.css, language.js, '_tools/**', .github/workflows/pages.yml]
+  pull_request:
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3
+        with:
+          persist-credentials: false
+      - run: python3 _tools/build.py
+      - run: python3 -B _tools/test.py
+      - run: node _tools/language.test.js
+
+  publish:
+    needs: check
+    if: github.event_name != 'pull_request' && github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    concurrency: publish-pages
+    permissions:
+      contents: write # commit the generated files
+      pages: write # ask for a Pages build, see below
+    steps:
+      - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3
+        with:
+          ref: ${{ github.ref_name }} # the newest state, not the commit that started the run
+          fetch-depth: 0
+      - run: python3 _tools/build.py
+      - id: commit
+        run: bash _tools/commit_pages.sh "$GITHUB_REF_NAME"
+      # A push made with GITHUB_TOKEN does not start a Pages build by itself.
+      - if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
