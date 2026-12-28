@@ -1,0 +1,5 @@
+# The generator writes LF. Without this a Windows checkout turns every page into CRLF and --check calls it stale.
+* text=auto eol=lf
+*.webp binary
+*.jpeg binary
+*.ttf binary
