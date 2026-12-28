@@ -107,13 +107,13 @@
       "playUrl": null,
       "descriptions": {
         "en": "Adjust your phone’s resolution to fill a wired monitor. Set your phone’s target FPS to match the monitor’s refresh rate. No root or computer required.",
-        "ru": "Настройте разрешение телефона под проводной монитор и задайте FPS телефона в соответствии с частотой обновления монитора. Без root и компьютера.",
-        "uk": "Налаштуйте роздільну здатність телефона під дротовий монітор і задайте FPS телефона відповідно до частоти оновлення монітора. Без root і комп’ютера.",
-        "fr": "Adaptez la résolution du téléphone à l’écran filaire et réglez la cadence du téléphone en images par seconde sur la fréquence de rafraîchissement de l’écran. Sans accès root ni ordinateur.",
-        "es": "Ajusta la resolución del teléfono para llenar el monitor conectado por cable. Iguala los FPS del teléfono a la frecuencia de actualización del monitor. Sin root ni ordenador.",
+        "ru": "Настройте разрешение телефона под проводной монитор и задайте целевой FPS телефона в соответствии с частотой обновления монитора. Без root и компьютера.",
+        "uk": "Налаштуйте роздільну здатність телефона під дротовий монітор і задайте цільовий FPS телефона відповідно до частоти оновлення монітора. Без root і комп’ютера.",
+        "fr": "Adaptez la résolution du téléphone à l’écran filaire et réglez la fréquence d’images cible (FPS) du téléphone sur la fréquence de rafraîchissement de cet écran. Sans accès root ni ordinateur.",
+        "es": "Ajusta la resolución del teléfono para llenar el monitor conectado por cable. Configura los FPS objetivo del teléfono según la frecuencia de actualización del monitor. Sin root ni ordenador.",
         "de": "Passe die Auflösung deines Smartphones an den per Kabel angeschlossenen Monitor an. Stimme die Ziel-FPS des Smartphones auf die Bildwiederholrate des Monitors ab. Ohne Root oder Computer.",
-        "pt": "Ajuste a resolução do celular para preencher o monitor conectado por cabo. Configure o FPS do celular de acordo com a taxa de atualização do monitor. Sem root ou computador.",
-        "it": "Adatta la risoluzione del telefono al monitor collegato via cavo. Imposta gli FPS del telefono in base alla frequenza di aggiornamento del monitor. Senza root né computer.",
+        "pt": "Ajuste a resolução do celular para preencher o monitor conectado por cabo. Configure o FPS alvo do celular de acordo com a taxa de atualização do monitor. Sem root ou computador.",
+        "it": "Adatta la risoluzione del telefono al monitor collegato via cavo. Imposta gli FPS di destinazione del telefono in base alla frequenza di aggiornamento del monitor. Senza root né computer.",
         "pl": "Dopasuj rozdzielczość telefonu do monitora podłączonego kablem. Ustaw docelową liczbę FPS telefonu zgodnie z częstotliwością odświeżania monitora. Bez roota i komputera.",
         "tr": "Telefonun çözünürlüğünü kabloyla bağlı monitörü dolduracak şekilde ayarlayın. Telefonun hedef FPS değerini monitörün yenileme hızıyla eşleştirin. Root veya bilgisayar gerekmez.",
         "zh-Hans": "调整手机分辨率，让画面铺满有线连接的显示器。将手机的目标帧率设置为与显示器刷新率一致。无需 root 或电脑。",
@@ -121,9 +121,9 @@
         "ja": "有線モニターの画面全体に映るようにスマホの解像度を調整し、スマホの目標 FPS をモニターのリフレッシュレートに合わせます。root 権限やパソコンは不要です。",
         "ko": "유선 모니터 화면에 꽉 차도록 휴대전화 해상도를 조정하세요. 휴대전화의 목표 FPS를 모니터 주사율에 맞추세요. 루팅이나 컴퓨터가 필요 없습니다.",
         "hi": "फ़ोन का रिज़ॉल्यूशन ऐसा रखें कि तस्वीर केबल से जुड़े मॉनिटर की पूरी स्क्रीन पर दिखे। फ़ोन का लक्ष्य FPS मॉनिटर की रीफ़्रेश दर के बराबर रखें। रूट या कंप्यूटर की ज़रूरत नहीं है।",
-        "ar": "اضبط دقة الهاتف لملء الشاشة المتصلة بكابل، واضبط معدل الإطارات المستهدف للهاتف ليتطابق مع معدل تحديث الشاشة. لا تحتاج إلى صلاحيات الروت أو جهاز كمبيوتر.",
+        "ar": "اضبط دقة الهاتف لملء الشاشة الخارجية المتصلة بكابل، واضبط معدل الإطارات المستهدف للهاتف ليتطابق مع معدل تحديث الشاشة الخارجية. لا تحتاج إلى صلاحيات الروت أو جهاز كمبيوتر.",
         "id": "Sesuaikan resolusi ponsel agar gambar memenuhi monitor yang terhubung melalui kabel. Samakan target FPS ponsel dengan laju penyegaran monitor. Tanpa root atau komputer.",
-        "vi": "Điều chỉnh độ phân giải điện thoại để hình ảnh lấp đầy màn hình kết nối bằng cáp. Đặt FPS mục tiêu của điện thoại bằng tần số quét của màn hình. Không cần root hay máy tính.",
+        "vi": "Điều chỉnh độ phân giải điện thoại để hình ảnh lấp đầy màn hình ngoài kết nối bằng cáp. Đặt FPS mục tiêu của điện thoại bằng tần số quét của màn hình ngoài. Không cần root hay máy tính.",
         "th": "ปรับความละเอียดของโทรศัพท์ให้เต็มจอภาพที่เชื่อมต่อด้วยสาย และตั้งค่า FPS เป้าหมายของโทรศัพท์ให้ตรงกับอัตรารีเฟรชของจอภาพ ไม่ต้องรูทหรือใช้คอมพิวเตอร์",
         "nl": "Pas de resolutie van je telefoon aan om de bekabelde monitor te vullen. Stem de doel-FPS van je telefoon af op de verversingssnelheid van de monitor. Geen root of computer nodig."
       }
@@ -136,14 +136,14 @@
       "playUrl": null,
       "descriptions": {
         "en": "Mirror your phone wirelessly to a compatible TV. Fill the screen without black bars or a stretched picture. No root or computer required.",
-        "ru": "Выведите экран телефона на совместимый телевизор без проводов, чёрных полос и растяжения картинки. Без root и компьютера.",
-        "uk": "Транслюйте екран телефона на сумісний телевізор без дротів, чорних смуг і розтягування зображення. Без root і комп’ютера.",
+        "ru": "Транслируйте экран телефона на совместимый телевизор без проводов. Изображение заполняет весь экран без чёрных полос и растяжения. Без root и компьютера.",
+        "uk": "Транслюйте екран телефона на сумісний телевізор без дротів. Зображення заповнює весь екран без чорних смуг і розтягування. Без root і комп’ютера.",
         "fr": "Dupliquez sans fil l’écran du téléphone sur un téléviseur compatible, en plein écran, sans bandes noires ni déformation. Sans accès root ni ordinateur.",
-        "es": "Duplica la pantalla del teléfono de forma inalámbrica en un televisor compatible, sin barras negras ni imágenes estiradas. Sin root ni ordenador.",
+        "es": "Duplica la pantalla del teléfono de forma inalámbrica en un televisor compatible. La imagen llena toda la pantalla, sin barras negras ni estiramientos. Sin root ni ordenador.",
         "de": "Spiegle dein Smartphone kabellos auf einem kompatiblen Fernseher. Das Bild füllt den Bildschirm ohne schwarze Balken oder Verzerrungen. Ohne Root oder Computer.",
-        "pt": "Espelhe a tela do celular sem fio em uma TV compatível, sem barras pretas ou imagem esticada. Sem root ou computador.",
-        "it": "Duplica lo schermo del telefono su una TV compatibile senza cavi, bande nere o immagini deformate. Senza root né computer.",
-        "pl": "Przesyłaj bezprzewodowo obraz z telefonu na zgodny telewizor bez czarnych pasów i rozciągania obrazu. Bez roota i komputera.",
+        "pt": "Espelhe a tela do celular sem fio em uma TV compatível. A imagem preenche a tela inteira, sem barras pretas nem distorção. Sem root ou computador.",
+        "it": "Duplica lo schermo del telefono senza cavi su una TV compatibile. L’immagine riempie tutto lo schermo, senza bande nere né deformazioni. Senza root né computer.",
+        "pl": "Przesyłaj bezprzewodowo obraz z telefonu na zgodny telewizor. Obraz wypełnia cały ekran bez czarnych pasów i rozciągania. Bez roota i komputera.",
         "tr": "Telefon ekranını uyumlu bir televizyona kablosuz olarak yansıtın. Siyah çubuklar veya görüntüde gerilme olmadan tam ekran kullanın. Root veya bilgisayar gerekmez.",
         "zh-Hans": "将手机屏幕无线投射到兼容的电视上，全屏显示，无黑边、不拉伸。无需 root 或电脑。",
         "zh-Hant": "將手機畫面無線鏡像輸出至相容的電視，滿版顯示，無黑邊、不拉伸。無須 root 或電腦。",
@@ -151,10 +151,10 @@
         "ko": "호환되는 TV에 휴대전화 화면을 무선으로 미러링하세요. 검은 여백이나 화면 늘어짐 없이 전체 화면으로 표시됩니다. 루팅이나 컴퓨터가 필요 없습니다.",
         "hi": "फ़ोन की स्क्रीन को बिना तार के संगत टीवी पर दिखाएँ। बिना काली पट्टियों या तस्वीर खींचे पूरी स्क्रीन भरें। रूट या कंप्यूटर की ज़रूरत नहीं है।",
         "ar": "اعرض شاشة هاتفك لاسلكيًا على تلفاز متوافق لملء الشاشة دون أشرطة سوداء أو تمديد الصورة. لا تحتاج إلى صلاحيات الروت أو جهاز كمبيوتر.",
-        "id": "Cerminkan layar ponsel secara nirkabel ke TV yang kompatibel tanpa bilah hitam atau gambar yang meregang. Tanpa root atau komputer.",
-        "vi": "Phản chiếu không dây màn hình điện thoại lên TV tương thích, không có viền đen hay hình ảnh bị kéo giãn. Không cần root hay máy tính.",
+        "id": "Cerminkan layar ponsel secara nirkabel ke TV yang kompatibel. Gambar memenuhi seluruh layar tanpa bilah hitam dan tanpa peregangan. Tanpa root atau komputer.",
+        "vi": "Phản chiếu không dây màn hình điện thoại lên TV tương thích. Hình ảnh lấp đầy màn hình TV, không có viền đen và không bị kéo giãn. Không cần root hay máy tính.",
         "th": "สะท้อนหน้าจอโทรศัพท์แบบไร้สายไปยังทีวีที่รองรับได้เต็มจอ โดยไม่มีแถบดำหรือภาพยืด ไม่ต้องรูทหรือใช้คอมพิวเตอร์",
-        "nl": "Spiegel je telefoonscherm draadloos op een geschikte tv, zonder zwarte balken of uitgerekt beeld. Geen root of computer nodig."
+        "nl": "Spiegel je telefoonscherm draadloos op een geschikte tv. Het beeld vult het hele scherm, zonder zwarte balken en zonder uitrekken. Geen root of computer nodig."
       }
     }
   ]

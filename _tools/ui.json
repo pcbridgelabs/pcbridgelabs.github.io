@@ -99,7 +99,7 @@
     "name": "Polski",
     "apps": "Aplikacje",
     "support": "Pomoc",
-    "hero": "Narzędzia na Androida do pracy przy biurku i oglądania telewizji",
+    "hero": "Narzędzia na Androida do pracy przy biurku i do telewizora",
     "privacy": "Polityka prywatności",
     "terms": "Warunki korzystania",
     "contact": "Napisz do nas",
@@ -115,7 +115,7 @@
     "privacy": "Gizlilik politikası",
     "terms": "Kullanım koşulları",
     "contact": "Bize ulaşın",
-    "email": "Uygulama veya gizlilik sorularınız için e-posta gönderin",
+    "email": "Uygulama veya gizlilikle ilgili sorularınız için şu adrese yazın:",
     "hint": "Uygulama adını, cihaz modelini ve Android sürümünü belirtin. Parolalarınızı, tuş kayıtlarınızı veya ödeme bilgilerinizi göndermeyin.",
     "language": "Dil"
   },
@@ -151,7 +151,7 @@
     "privacy": "プライバシー ポリシー",
     "terms": "利用規約",
     "contact": "お問い合わせ",
-    "email": "アプリのサポートやプライバシーに関するお問い合わせ先",
+    "email": "アプリのサポートやプライバシーに関するお問い合わせ先：",
     "hint": "アプリ名、端末の機種、Android のバージョンをお知らせください。パスワード、キー入力の記録、決済情報は送信しないでください。",
     "language": "言語"
   },
@@ -163,7 +163,7 @@
     "privacy": "개인정보처리방침",
     "terms": "이용약관",
     "contact": "문의하기",
-    "email": "앱 지원 및 개인정보 관련 문의는 다음 주소로 보내 주세요",
+    "email": "앱 지원 및 개인정보 관련 문의는 다음 주소로 보내 주세요:",
     "hint": "앱 이름, 기기 모델, Android 버전을 알려 주세요. 비밀번호, 키 입력 기록, 결제 정보는 보내지 마세요.",
     "language": "언어"
   },
@@ -175,7 +175,7 @@
     "privacy": "निजता नीति",
     "terms": "इस्तेमाल की शर्तें",
     "contact": "संपर्क करें",
-    "email": "ऐप से जुड़ी मदद या निजता के सवालों के लिए ईमेल करें",
+    "email": "ऐप से जुड़ी मदद या निजता के सवालों के लिए इस पते पर ईमेल करें:",
     "hint": "ऐप का नाम, डिवाइस का मॉडल और Android का वर्शन लिखें। पासवर्ड, दबाई गई कुंजियों का रिकॉर्ड या भुगतान की जानकारी न भेजें।",
     "language": "भाषा"
   },
