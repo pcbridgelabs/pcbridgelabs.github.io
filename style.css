@@ -162,5 +162,16 @@ li { margin-block: 8px; }
 .home, .site-header, .site-footer { overflow-wrap: anywhere; }
 .home .status { min-width: 0; }
 .home .status::before { flex: none; }
-[dir="rtl"] .hero h1, [dir="rtl"] .app h2 { letter-spacing: normal; }
+/* Tight Latin spacing pushes joined letters and stacked marks into each other. */
+.hero h1:is(:lang(ar), :lang(hi), :lang(th), :lang(ja), :lang(ko), :lang(zh)) { letter-spacing: normal; }
+[dir="rtl"] .app h2 { letter-spacing: normal; }
+/* Room for marks above and below the line when a heading takes several lines. */
+.hero h1:is(:lang(ar), :lang(hi), :lang(th), :lang(vi)) { line-height: 1.4; }
+/* PT Sans has no Vietnamese letters: one word came out in two fonts. */
+:lang(vi) { --aux-font: var(--main-font); }
+/* Korean breaks between words, Japanese between phrases where the browser can. */
+:lang(ko) { word-break: keep-all; }
+.hero h1:lang(ja) { word-break: auto-phrase; }
+.languages { display: flex; flex-wrap: wrap; gap: 0 18px; width: 100%; }
+.languages a { display: inline-flex; align-items: center; min-height: 44px; }
 [dir="rtl"] .app h2 { text-align: right; }
