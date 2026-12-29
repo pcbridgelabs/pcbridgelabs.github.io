@@ -26,7 +26,8 @@ b.build(True)
 data, ui = b.read('catalog-v2.json'), b.read('_tools/ui.json')
 for lang in b.TAGS:
     tags = Page(b.ROOT / lang / 'index.html').tags
-    assert sum(t == 'a' and a.get('href') == '../pc-display-privacy.html' for t, a in tags) == 1
+    for key in ('privacy', 'terms'):
+        assert sum(t == 'a' and a.get('href') == f'../pc-display-{key}.html' for t, a in tags) == 1
     assert ('html', dict(lang=lang, dir='rtl' if lang == 'ar' else 'ltr', **{'data-root':'../'})) in tags
     assert [a['value'] for t,a in tags if t=='option'] == b.TAGS
     assert [a['value'] for t,a in tags if t=='option' and 'selected' in a] == [lang]
@@ -44,7 +45,7 @@ places = {''} | {lang + '/' for lang in b.TAGS}
 assert canonical == {b.URL + p for p in places}
 site = ElementTree.parse(b.ROOT / 'sitemap.xml').getroot()
 space = '{http://www.sitemaps.org/schemas/sitemap/0.9}'
-assert {u.find(space + 'loc').text for u in site} == {b.URL + p for p in places | {'privacy.html', 'terms.html', 'pc-display-privacy.html'}}
+assert {u.find(space + 'loc').text for u in site} == {b.URL + p for p in places | {'privacy.html', 'terms.html', 'pc-display-privacy.html', 'pc-display-terms.html'}}
 assert (b.ROOT / 'app-ads.txt').read_text().strip() == 'google.com, pub-9273871700044859, DIRECT, f08c47fec0942fa0'
 
 # Logos the app would refuse must stop the build.

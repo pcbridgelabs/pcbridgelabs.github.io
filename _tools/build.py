@@ -77,7 +77,7 @@ def validate(data, ui):
         require(set(row) == set(ui['en']), 'Missing UI text')
         for value in row.values():
             text(value, 300)
-    for stage in ('development', 'testing', 'available'):
+    for stage in ('development', 'internal', 'testing', 'available'):
         translations(data['labels'][stage], 'labels ' + stage)
     ids, packages, legacy = set(), set(), []
     for app in data['apps']:
@@ -88,7 +88,7 @@ def validate(data, ui):
         ids.add(slug)
         text(app['name'], 55)
         translations(app['descriptions'], slug)
-        require(app['stage'] in ('testing', 'development'), slug + ': stage must be development or testing')
+        require(app['stage'] in ('testing', 'internal', 'development'), slug + ': stage must be development, internal or testing')
         icon = app['icon']
         require(re.fullmatch(r'(?:assets/)?[A-Za-z0-9 _-]{1,90}\.webp', icon), f'{slug}: wrong logo path: {icon}')
         # GitHub Pages is case-sensitive, Windows is not.
@@ -131,14 +131,12 @@ def page(data, ui, tag, root=False):
         actions = []
         if link:
             actions.append(f'<a dir="ltr" href="{esc(link)}">Google Play ↗</a>')
-        if slug == 'pc-keyboard':
-            for key in ('privacy', 'terms'):
-                suffix = '' if tag == 'en' else ' (EN)'
-                actions.append(f'<a hreflang="en" href="{prefix}{key}.html">{t[key]}{suffix}</a>')
-        if slug == 'pc-display':
+        if slug in ('pc-keyboard', 'pc-display'):
+            legal = 'pc-display-' if slug == 'pc-display' else ''
             suffix = '' if tag == 'en' else ' (EN)'
-            actions.append(f'<a hreflang="en" href="{prefix}pc-display-privacy.html">{t["privacy"]}{suffix}</a>')
-        if slug != 'pc-keyboard' and not link:
+            for key in ('privacy', 'terms'):
+                actions.append(f'<a hreflang="en" href="{prefix}{legal}{key}.html">{t[key]}{suffix}</a>')
+        elif not link:
             actions.append(f'<a href="mailto:{EMAIL}?subject={quote(app["name"], safe="")}">{t["contact"]}</a>')
         cards.append(f"""<article class="panel app" id="{slug}">
   <div class="app-header">
@@ -208,7 +206,7 @@ def sitemap():
     alternates = ''.join(f'<xhtml:link rel="alternate" hreflang="{k}" href="{URL}{k}/"/>' for k in TAGS)
     alternates += f'<xhtml:link rel="alternate" hreflang="x-default" href="{URL}"/>'
     rows = [f'<url><loc>{URL}{path}</loc>{alternates}</url>' for path in [''] + [k + '/' for k in TAGS]]
-    rows += [f'<url><loc>{URL}{path}</loc></url>' for path in ('privacy.html', 'terms.html', 'pc-display-privacy.html')]
+    rows += [f'<url><loc>{URL}{path}</loc></url>' for path in ('privacy.html', 'terms.html', 'pc-display-privacy.html', 'pc-display-terms.html')]
     return ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
             'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + '\n'.join(rows) + '\n</urlset>\n')
 

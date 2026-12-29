@@ -66,6 +66,28 @@
       "vi": "Đã phát hành",
       "th": "พร้อมใช้งาน",
       "nl": "Beschikbaar"
+    },
+    "internal": {
+      "en": "Internal testing",
+      "ru": "Внутреннее тестирование",
+      "uk": "Внутрішнє тестування",
+      "fr": "Tests internes",
+      "es": "Pruebas internas",
+      "de": "Interner Test",
+      "pt": "Testes internos",
+      "it": "Test interno",
+      "pl": "Testy wewnętrzne",
+      "tr": "Dahili test",
+      "zh-Hans": "内部测试",
+      "zh-Hant": "內部測試",
+      "ja": "内部テスト",
+      "ko": "내부 테스트",
+      "hi": "आंतरिक परीक्षण",
+      "ar": "اختبار داخلي",
+      "id": "Pengujian internal",
+      "vi": "Thử nghiệm nội bộ",
+      "th": "การทดสอบภายใน",
+      "nl": "Interne test"
     }
   },
   "apps": [
@@ -103,7 +125,7 @@
       "id": "pc-display",
       "name": "PC Display – Resolution & FPS",
       "icon": "PC Display Icon.webp",
-      "stage": "development",
+      "stage": "internal",
       "playUrl": null,
       "descriptions": {
         "en": "Adjust your phone’s resolution to fill a wired monitor. Set your phone’s target FPS to match the monitor’s refresh rate. No root or computer required.",
@@ -130,7 +152,7 @@
     },
     {
       "id": "tv-cast",
-      "name": "TV Cast: No Black Bars",
+      "name": "TV Cast – No Black Bars",
       "icon": "TV Cast No Black Bars Icon.webp",
       "stage": "development",
       "playUrl": null,
