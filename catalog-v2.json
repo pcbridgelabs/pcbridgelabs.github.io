@@ -101,7 +101,7 @@
     },
     {
       "id": "pc-display",
-      "name": "PC Display: Resolution & FPS",
+      "name": "PC Display – Resolution & FPS",
       "icon": "PC Display Icon.webp",
       "stage": "development",
       "playUrl": null,

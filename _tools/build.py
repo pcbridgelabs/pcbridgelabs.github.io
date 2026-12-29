@@ -135,7 +135,10 @@ def page(data, ui, tag, root=False):
             for key in ('privacy', 'terms'):
                 suffix = '' if tag == 'en' else ' (EN)'
                 actions.append(f'<a hreflang="en" href="{prefix}{key}.html">{t[key]}{suffix}</a>')
-        elif not link:
+        if slug == 'pc-display':
+            suffix = '' if tag == 'en' else ' (EN)'
+            actions.append(f'<a hreflang="en" href="{prefix}pc-display-privacy.html">{t["privacy"]}{suffix}</a>')
+        if slug != 'pc-keyboard' and not link:
             actions.append(f'<a href="mailto:{EMAIL}?subject={quote(app["name"], safe="")}">{t["contact"]}</a>')
         cards.append(f"""<article class="panel app" id="{slug}">
   <div class="app-header">
@@ -205,7 +208,7 @@ def sitemap():
     alternates = ''.join(f'<xhtml:link rel="alternate" hreflang="{k}" href="{URL}{k}/"/>' for k in TAGS)
     alternates += f'<xhtml:link rel="alternate" hreflang="x-default" href="{URL}"/>'
     rows = [f'<url><loc>{URL}{path}</loc>{alternates}</url>' for path in [''] + [k + '/' for k in TAGS]]
-    rows += [f'<url><loc>{URL}{path}</loc></url>' for path in ('privacy.html', 'terms.html')]
+    rows += [f'<url><loc>{URL}{path}</loc></url>' for path in ('privacy.html', 'terms.html', 'pc-display-privacy.html')]
     return ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
             'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + '\n'.join(rows) + '\n</urlset>\n')
 
